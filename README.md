@@ -132,4 +132,4 @@ No Power BI Desktop? See the PDF export: [`report/Retail_Sales_Performance.pdf`]
 
 ## Author
 
-**[Your Name]** · [LinkedIn](https://www.linkedin.com/in/your-profile) · [Portfolio](https://your-portfolio-link)
+**[Ashish Kukadiya]** · [LinkedIn](https://www.linkedin.com/in/theashishkukadiya/)
